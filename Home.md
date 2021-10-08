@@ -6,3 +6,7 @@ The event-by-event responses from the weight files are binned into the the analy
 
 **How to use:**
 
+bin/make_xsec_response
+-w /path/to/caffile.root
+-m /path/to/wgtfile.root
+-o path/to/desired/outputfile.root
