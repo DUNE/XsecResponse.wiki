@@ -10,3 +10,4 @@ bin/make_xsec_response
 -w /path/to/caffile.root
 -m /path/to/wgtfile.root
 -o path/to/desired/outputfile.root
+-selec {nue or numu}
